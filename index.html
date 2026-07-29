@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HelpTech – Certyfikowane doradztwo inżynierskie online</title>
 <meta name="description" content="HelpTech – profesjonalne ekspertyzy budowlane online z kwalifikowanym podpisem elektronicznym. Certyfikowani inżynierowie, realizacja od 6 godzin.">
+<link rel="alternate" hreflang="pl" href="https://helptech.com.pl/">
+<link rel="alternate" hreflang="en" href="https://helptech.com.pl/en/">
+<link rel="alternate" hreflang="de" href="https://helptech.com.pl/de/">
+<link rel="alternate" hreflang="x-default" href="https://helptech.com.pl/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -25,6 +29,11 @@ body{font-family:'Inter',sans-serif;color:#1e293b;background:#fff}
 .nav-links a:hover{color:var(--blue)}
 .nav-cta{background:var(--orange);color:#fff !important;padding:10px 22px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none;transition:background .2s}
 .nav-cta:hover{background:#e07e2a}
+.navbar{gap:16px}
+.langs{display:flex;gap:10px;font-size:13px;font-weight:700}
+.langs a{color:var(--gray);text-decoration:none;padding-bottom:2px;border-bottom:2px solid transparent}
+.langs a:hover{color:var(--blue)}
+.langs a.on{color:var(--blue);border-color:var(--orange)}
 @media(max-width:860px){.nav-links a:not(.nav-cta){display:none}}
 
 /* ====== HERO ====== */
@@ -135,6 +144,7 @@ body{font-family:'Inter',sans-serif;color:#1e293b;background:#fff}
     <a href="#kontakt">Kontakt</a>
     <a class="nav-cta" href="mailto:biuro@helptech.com.pl">Złóż zapytanie</a>
   </div>
+  <div class="langs"><a class="on" href="/">PL</a><a href="/en/">EN</a><a href="/de/">DE</a></div>
 </nav>
 
 <!-- HERO -->
